@@ -1,44 +1,44 @@
-# João Paulo 👋
+# João Paulo Calixto da Silva
 
-![Desenvolvedor Mobile & Front-End](https://img.shields.io/badge/Desenvolvedor-Mobile%20%26%20Front--End-blue?style=for-the-badge)
-![Bacharel em Ciência da Computação](https://img.shields.io/badge/Ciência%20da%20Computação-IFCE-green?style=for-the-badge)
-![Pós-Graduação](https://img.shields.io/badge/Pós--Graduação-Tech%20Educacionais-orange?style=for-the-badge)
-
-Engenheiro de Software com foco em ecossistemas Mobile (Flutter, React Native) e Web, especializado em **Acessibilidade Digital (WCAG)**, **UX Inclusiva** e **Inteligência Artificial Aplicada**.
+**Desenvolvedor de Software Júnior | Bacharel em Ciência da Computação (IFCE)**  
+Pós-graduando em Tecnologias Educacionais com foco em desenvolvimento Mobile (Flutter, Dart, React Native) e Web (Java, JavaScript). Especialista no desenvolvimento de soluções inclusivas com acessibilidade digital (WCAG/NVDA), arquitetura limpa, bancos de dados relacionais e tecnologias assistivas.
 
 ---
 
-### 🌟 Projeto Autoral em Destaque
+## Projeto Autoral em Destaque
 
-#### 📱 Gráficos Táteis — Aplicativo Mobile Inclusivo e Interativo
-> **Propriedade Intelectual / Projeto Autoral**  
-> *(Código-fonte mantido em repositório privado para proteção)*
+### Gráficos Táteis — Aplicativo Mobile Inclusivo e Interativo
+> *Propriedade Intelectual / Projeto Autoral registrado no **INPI**. (Código-fonte mantido em repositório privado para proteção legal).*
 
-Aplicativo mobile desenvolvido em **Flutter & Dart** para renderização tátil 2D/3D interativa. Utiliza algoritmos de detecção de proximidade com o `Custom Painter`, feedback háptico (vibração), resposta de áudio (TTS/STT) e integração total com leitores de tela.
+O **Gráficos Táteis** é um aplicativo mobile desenvolvido para ampliar o acesso de pessoas com deficiência visual a conteúdos matemáticos tradicionalmente restritos ao campo visual. A solução integra uma abordagem multissensorial combinando toque, vibração e áudio em tempo real.
 
-- ♿ **Acessibilidade & Usabilidade:** Validação técnica realizada com a metodologia SUS (*System Usability Scale*) junto a usuários reais.
-- 📺 **Reconhecimento na Mídia:** Destaque em reportagem nacional na **Rede Globo / G1**.
-- 🎤 **Divulgação Científica:** Palestrante Convidado no *2º Seminário Pernambucano de Tecnologia Assistiva (SPTA)*.
-
----
-
-### 💻 Outros Projetos & Trabalhos Acadêmicos
-
-- **Sistema Java Web (CRUD & Gestão):** Aplicação desenvolvida sob arquitetura MVC, Servlets, JSP e MySQL.
-- **Parser e Visualizador AST:** Construção de analisador sintático em Python com árvore de sintaxe abstrata (Matplotlib).
+- **Stack Tecnológica:** Desenvolvido em **Flutter (Dart)**, utilizando `CustomPainter` para renderização gráfica dinâmica de trilhas pontilhadas e pontos amostrados.
+- **Acessibilidade e Usabilidade:** Integração com leitores de tela via `Semantics`, síntese de fala em português (`flutter_tts`), comandos de voz e feedback háptico sincronizado. Suporte a funções matemáticas ($X^2$, $\text{sen}(x)$, $\text{cos}(x)$) e formas geométricas 2D/3D.
+- **Validação Científica:** Avaliado empiricamente com 10 participantes com deficiência visual, alcançando média de **86.75 na Escala SUS (Classificação A / Excelente)** e alta taxa de conclusão de tarefas.
+- **Reconhecimento:** Divulgado em reportagem nacional na **Rede Globo / G1** e apresentado no *2º Seminário Pernambucano de Tecnologia Assistiva (SPTA)*.
 
 ---
 
-### 🚀 Habilidades & Tecnologias
+## Outros Projetos & Trabalhos Acadêmicos
+
+- **[Sistema Java Web (CRUD & Gestão)](https://github.com/joaopal/trabalho-final-tjw)**  
+  Aplicação backend desenvolvida em **Java (Spring Boot, Servlets, JSP, JDBC)** sob arquitetura MVC, com persistência em MySQL/H2 e validação de regras de negócio acadêmicas.
+
+- **[Parser e Visualizador AST](https://github.com/joaopal/avaliacao-4)**  
+  Analisador sintático construído em **Python** para Teoria da Computação, estruturado com gramática BNF, manipulação de árvores de sintaxe abstrata e renderização gráfica via Matplotlib.
+
+---
+
+## Habilidades & Tecnologias
 
 - **Mobile & Front-End:** Flutter, Dart, React Native, JavaScript, HTML5, CSS3, Figma
-- **Back-End & Engenharia:** Java (Servlets/JSP, JDBC), Python, POO, Arquitetura MVC, SQL
-- **Qualidade & UX/UI:** Acessibilidade (WCAG / NVDA), Testes de Usabilidade (SUS), Feedback Háptico e Áudio
-- **Inovação & Segurança:** Prompt Engineering (Microsoft) e Segurança da Informação (LGPD/SGSI)
+- **Back-End & Engenharia:** Java (Spring Boot, Servlets, JSP, JDBC), Python, POO, Arquitetura MVC, SQL, MySQL
+- **Qualidade, UX & Acessibilidade:** WCAG, NVDA, TalkBack, Avaliação de Usabilidade (SUS), Feedback Háptico e TTS/STT
+- **Segurança & Inovação:** Segurança da Informação, LGPD, SGSI e Prompt Engineering
 
 ---
 
-### 📫 Conecte-se Comigo
+## Conecte-se Comigo
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/joao-paulo-calixto)
-[![E-mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joaopauloy39@gmail.com)
+- **LinkedIn:** [in/joao-paulo-calixto](https://linkedin.com/in/joao-paulo-calixto)
+- **E-mail:** joaopauloy39@gmail.com
